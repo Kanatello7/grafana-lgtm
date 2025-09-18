@@ -1,0 +1,23 @@
+
+# FastAPI and web server
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.9.0
+
+# OpenTelemetry core packages
+opentelemetry-api==1.28.0
+opentelemetry-sdk==1.28.0
+opentelemetry-instrumentation==0.49b0
+
+# OpenTelemetry exporters for OTLP
+opentelemetry-exporter-otlp==1.28.0
+opentelemetry-exporter-otlp-proto-grpc==1.28.0
+
+# OpenTelemetry instrumentations
+opentelemetry-instrumentation-fastapi==0.49b0
+opentelemetry-instrumentation-logging==0.49b0
+opentelemetry-instrumentation-requests==0.49b0
+
+# Additional dependencies
+python-multipart==0.0.12
+httpx==0.27.0
